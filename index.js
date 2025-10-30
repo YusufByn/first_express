@@ -29,14 +29,13 @@ app.listen(3000, ()=> {
 //     });
 // })
 
-
-
 // IMPORTER LES ROUTES
 const tableauRouter = require('./routes/tableau.route');
 const addDataRouter = require('./routes/addData.route');
 const pairOrNotRouter = require('./routes/pairOrNot.route');
 const CountLength = require('./routes/CountLength.route');
 const addNumbers = require('./routes/addNumbers.route');
+const CheckPassword = require('./routes/CheckPassword.route');
 
 // Activation des routes
 app.use('/', tableauRouter);
@@ -44,4 +43,6 @@ app.use('/', addDataRouter);
 app.use('/', pairOrNotRouter);
 app.use('/', CountLength);
 app.use('/', addNumbers);
+app.use('/', CheckPassword);
+
 
